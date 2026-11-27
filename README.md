@@ -48,10 +48,7 @@ Invoke `project-context-audit` when entering an unfamiliar project, investigatin
 
 The skill is advisory and task-scoped. It does not override user instructions or the host agent's policies.
 
-## Project-specific knowledge
-
-Keep reusable discovery guidance here. Put repository-specific architecture, file maps, commands, and conventions in that repository's own instructions or skills. For example, a project may have a dedicated `td-source-audit` skill alongside this global skill.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
+

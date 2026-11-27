@@ -1,4 +1,4 @@
----
+﻿---
 name: project-context-audit
 description: >
   Project-agnostic source and context discovery for coding agents. Use before
@@ -119,4 +119,4 @@ Do not copy whole files into the manifest unless requested. Prefer paths and foc
 - Reuse project conventions and tools already present.
 - Do not modify files during a context audit unless the user separately requested implementation.
 - Do not claim a percentage of tokens or files saved unless it was actually measured with a stated method.
-- The skill is reusable across projects; project-specific knowledge belongs in that project's own instructions or skills.
+
